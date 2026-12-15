@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="4 finish (1).png" alt="banner" width="">
+  <img src="4 finish (1).webp" alt="banner" width="">
 </p>
 
 ## About Me
