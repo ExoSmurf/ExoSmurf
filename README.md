@@ -16,4 +16,5 @@ Computer Science student. Daily driving Linux, making unused webapps in free tim
 
 - **[ZapisyGrupowe](https://github.com/ExoSmurf/ZapisyGrupowe)**: electronic sign-up for lab groups. FastAPI, PostgreSQL, Docker. Live at [zapisy-grupowe.xyz](https://zapisy-grupowe.xyz).
 - **[Solaris](https://github.com/ExoSmurf/Solaris)**: a portfolio that pretends to be a solar system. Three.js, Vite.
+- **[TouchTime](https://github.com/ExoSmurf/TouchTime)**: a project created to calculate balls touch time for player / team in Volleyball.
 - **MUvMM Research** (private): research on multimodal vs. unimodal models for detecting image manipulation.
